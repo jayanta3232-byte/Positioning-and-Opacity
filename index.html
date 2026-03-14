@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positioning and Opacity</title>
+    <style>
+        h2{
+            color: azure;
+            background-color: crimson;
+            font-size: 29px;
+            font-weight: bolder;
+            border: 5px solid white;
+            
+        }
+        p{
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: underline;
+            color:antiquewhite;
+        }
+        p:hover{
+            color: ghostwhite;
+        }
+        div.Absolute{
+            position: absolute;
+            padding: 0.3;
+            background-color: rgb(227, 252, 4);
+            font-size: 20px;
+            font-weight: bold;
+        }
+        div.Relative{
+            position: relative;
+            padding: 0.6;
+            background-color: rgb(227, 252, 4);
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        div.First{
+            position: absolute;
+            padding: 0.9;
+            background-color: rgb(4, 194, 252);
+            font-size: 20px;
+            font-weight: bold;
+            
+        }
+        body{
+            background-image: url("data:image/png;base64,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");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+    </style>
+</head>
+<body>
+  <h2>MISSION JEET</h2>
+  <p><b>Through our flagship programme, Mission 'Jeet', the foundation provides a canopy along with a certain amount of free
+sanitary pads to the women in remote villages.</b></p> 
+<div class="Absolute">
+    Mission Jeet is a educational Platform.
+</div>
+<div class="Relative">You Can register From our App.</div>
+<div class="First">Mission Jeet is the second hand of Next Toppers.</div>
+<div class="Second">Launched by our <mark>Shobit Nirwan Sir</mark></div>
+<p>As a result, over a million cases of TB are missed in India every year. In order to address these challenges, project
+“Joint Effort for Elimination of Tuberculosis” (JEET) was envisaged.</p>
+</body>
+</html>
